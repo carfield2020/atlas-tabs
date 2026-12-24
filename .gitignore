@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.openai/
+qa/
+*.zip
+.npmrc
+.env*
+.DS_Store
+AGENTS.md
+design-qa.md
